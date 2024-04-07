@@ -3,7 +3,7 @@
 - **제약 조건에 따른 n의 최댓값을 시간 복잡도 표현식에 대입했을 때의 연산 횟수가 (10^8)을 넘지 않아야 함**
   - 예를들어, n이 (10^4)이고 알고리즘의 시간 복잡도가 (O(n^2))라면 실제 연산 횟수는 ( (10^4)^2 = 10^8 )
   - 이 경우 연산 횟수가 (10^8)에 근접하기 때문에 시간 제한에 걸리지 않을 가능성이 있지만, 여유가 없는 상황
-
+- 파이썬 기본 함수 시간복잡도 : https://wiki.python.org/moin/TimeComplexity
 
 [Reference]
   - [제약조건으로 시간 복잡도를 구하는 방법](https://www.inflearn.com/questions/1138929/%EC%A0%9C%EC%95%BD%EC%A1%B0%EA%B1%B4%EC%9C%BC%EB%A1%9C-%EC%8B%9C%EA%B0%84-%EB%B3%B5%EC%9E%A1%EB%8F%84%EB%A5%BC-%EA%B5%AC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
